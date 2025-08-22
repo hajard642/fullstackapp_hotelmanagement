@@ -5,10 +5,10 @@ services:
     image: mysql:8.0
     container_name: phegon-db
     environment:
-      MYSQL_DATABASE: phegon_hotel_db
-      MYSQL_ROOT_PASSWORD: rootpass
-      MYSQL_USER: appuser
-      MYSQL_PASSWORD: apppass
+      MYSQL_DATABASE: db
+      MYSQL_ROOT_PASSWORD: 
+      MYSQL_USER: 
+      MYSQL_PASSWORD: 
     ports:
       - "3306:3306"
     volumes:
@@ -24,9 +24,9 @@ services:
     ports:
       - "8082:8082"
     environment:
-      SPRING_DATASOURCE_URL: jdbc:mysql://db:3306/phegon_hotel_db?useSSL=false
-      SPRING_DATASOURCE_USERNAME: appuser
-      SPRING_DATASOURCE_PASSWORD: apppass
+      SPRING_DATASOURCE_URL: jdbc:mysql://db:3306/db
+      SPRING_DATASOURCE_USERNAME: 
+      SPRING_DATASOURCE_PASSWORD: 
     networks:
       - phegon-net
     extra_hosts:
@@ -40,7 +40,7 @@ services:
     ports:
       - "8081:3000"
     environment:
-      - VITE_API_URL=http://host.docker.internal:8082 # Solution magique
+      - VITE_API_URL=http://host.docker.internal:8082 
     networks:
       - phegon-net
     extra_hosts:
