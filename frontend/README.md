@@ -1,73 +1,114 @@
-# Welcome to your Lovable project
+# Hotel Management System
 
-## Project info
+A full-stack web application for hotel management built with **Spring Boot (Java)** on the backend and **React (TypeScript + Vite)** on the frontend.
 
-**URL**: https://lovable.dev/projects/68ee7ce6-c91c-4dc3-8c89-4c81d8d42111
+---
 
-## How can I edit this code?
+## 🚀 Features
+- User authentication & authorization (Spring Security)
+- Manage hotels, rooms, and reservations
+- REST API backend (Java + Spring Boot)
+- Frontend with React, TypeScript, and TailwindCSS
+- Database persistence with JPA/Hibernate
+- DTO & Entity pattern for clean architecture
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## 🛠️ Tech Stack
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/68ee7ce6-c91c-4dc3-8c89-4c81d8d42111) and start prompting.
+### Backend (Java + Spring Boot)
+- Spring Boot
+- Spring Security
+- JPA / Hibernate
+- Maven
+- Java 17+
 
-Changes made via Lovable will be committed automatically to this repo.
+### Frontend (React + TypeScript)
+- React 18
+- Vite
+- TailwindCSS
+- ESLint
+- TypeScript
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 📂 Project Structure
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+```
+project-root/
+│
+├── backend/                 # Spring Boot application
+│   ├── src/main/java/com/phegondev/phegonhotel/
+│   │   ├── controller/      # REST controllers
+│   │   ├── dto/             # Data Transfer Objects
+│   │   ├── entity/          # Database entities
+│   │   ├── repository/      # Spring Data repositories
+│   │   ├── response/        # Response wrappers
+│   │   ├── service/         # Business logic
+│   │   └── PhegonHotelApplication.java # Main entry point
+│   ├── src/main/resources/  # Configurations & application.properties
+│   └── pom.xml              # Maven dependencies
+│
+├── frontend/                # React + TypeScript app
+│   ├── public/              # Static assets
+│   ├── src/
+│   │   ├── assets/          # Images, icons
+│   │   ├── components/      # Reusable UI components
+│   │   ├── pages/           # Page-level components
+│   │   ├── App.tsx          # App root
+│   │   └── main.tsx         # Entry point
+│   ├── package.json         # Dependencies & scripts
+│   └── vite.config.ts       # Vite configuration
+│
+└── README.md                # Project documentation
+```
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## ⚙️ Setup & Installation
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/your-username/hotel-management-system.git
+cd hotel-management-system
+```
 
-# Step 3: Install the necessary dependencies.
-npm i
+### 2️⃣ Backend Setup
+```bash
+cd backend
+./mvnw clean install   # build the project
+./mvnw spring-boot:run # run the backend
+```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+- Backend runs on **http://localhost:8080**
+
+### 3️⃣ Frontend Setup
+```bash
+cd frontend
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+- Frontend runs on **http://localhost:5173**
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## 📌 API Endpoints (Examples)
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- `POST /api/auth/login` → User login  
+- `POST /api/auth/register` → User registration  
+- `GET /api/rooms` → List all rooms  
+- `POST /api/reservations` → Create reservation  
 
-## What technologies are used for this project?
+---
 
-This project is built with:
+## 🧑‍🤝‍🧑 Contributing
+1. Fork the repo  
+2. Create a new branch (`feature/your-feature`)  
+3. Commit your changes  
+4. Open a Pull Request  
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/68ee7ce6-c91c-4dc3-8c89-4c81d8d42111) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+## 📄 License
+This project is licensed under the **MIT License**.
